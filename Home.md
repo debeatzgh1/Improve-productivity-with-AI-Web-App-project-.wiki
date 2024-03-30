@@ -4,4 +4,4 @@ Improve future career opportunities with free Google cloud education.
 Join best paid partnership programs and make money from home promoting brands. 
  Improve your lifestyle and productivity with one single web click, 
 Access your lifestyle and productivity tools, ideas and content all in one web.
-[Start for free](https://github.com/debeatzgh1/Digital-store-/commit/ebe3478545f10a684a778a4ff887bedfa74c9751/checks?check_suite_id=15055318425)
+[# Home page](https://github.com/debeatzgh1/Digital-store-)
