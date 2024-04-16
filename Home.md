@@ -7,3 +7,5 @@ Access your lifestyle and productivity tools, ideas and content all in one web.
 [# Home page](https://github.com/debeatzgh1/Digital-store-)
 
 # [Products ](https://github.com/debeatzgh1/Order-Products-Services-/issues/6#issue-2216665768)
+
+# [About Digital products ](https://github.com/debeatzgh1/Order-Products-Services-/issues/7#issue-2245913944)
