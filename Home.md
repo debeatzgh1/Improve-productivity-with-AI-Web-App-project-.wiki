@@ -11,3 +11,5 @@ Access your lifestyle and productivity tools, ideas and content all in one web.
 # [About Digital products ](https://github.com/debeatzgh1/Order-Products-Services-/issues/7#issue-2245913944)
 
 # [Sell your own products ](https://github.com/debeatzgh1/Order-Products-Services-/issues/9#issue-2245925564)
+
+# [Create your own products ](https://github.com/debeatzgh1/Order-Products-Services-/issues/8#issue-2245917456)
