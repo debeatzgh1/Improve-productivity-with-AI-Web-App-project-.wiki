@@ -4,12 +4,20 @@ Improve future career opportunities with free Google cloud education.
 Join best paid partnership programs and make money from home promoting brands. 
  Improve your lifestyle and productivity with one single web click, 
 Access your lifestyle and productivity tools, ideas and content all in one web.
-[# Home page](https://github.com/debeatzgh1/Digital-store-)
+[FAQs](https://github.com/debeatzgh1/Digital-store-/issues/13)
 
-# [Products ](https://github.com/debeatzgh1/Order-Products-Services-/issues/6#issue-2216665768)
+[Home page](https://github.com/debeatzgh1/Digital-store-)
 
-# [About Digital products ](https://github.com/debeatzgh1/Order-Products-Services-/issues/7#issue-2245913944)
+[See what's New](https://github.com/debeatzgh1/Digital-store-/discussions/18)
 
-# [Sell your own products ](https://github.com/debeatzgh1/Order-Products-Services-/issues/9#issue-2245925564)
+[Request New features](https://github.com/debeatzgh1/Digital-store-/discussions/11)
 
-# [Create your own products ](https://github.com/debeatzgh1/Order-Products-Services-/issues/8#issue-2245917456)
+[Online business tools and ideas](https://github.com/Digital-creators-hub/Online-business-tools-and-ideas-for-startups-)
+
+[Our products and services](https://github.com/debeatzgh1/our-products-and-services-)
+
+[Tech business tools and ideas](https://github.com/debeatzgh1/Tech-tools-and-ideas-for-startups)
+
+[Learn more about us](https://gist.github.com/debeatzgh1/98cf571e21881f4a39560503988861d3)
+
+
